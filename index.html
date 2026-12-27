@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>scp_foundation. (Site-19) — Bloxd.io SCP Roleplay World Wiki</title>
+  <meta name="description" content="Official archive for scp_foundation. (Site-19), a custom 512,000-character World Code SCP roleplay, progression, and tactical PvP world in Bloxd.io created by KARS_ULF. Full details on all 10 SCPs, 6 department XP tracks, RRT, ISD 23-cam CCTV, CI, Ethics Committee, Alpha Warhead, generators, and 16-article constitution." />
+  <meta name="keywords" content="Bloxd.io worlds, Bloxd.io SCP, scp_foundation., Site-19 Bloxd.io, KARS_ULF, Bloxdkars, Bloxd.io roleplay world, Bloxd.io custom scripted world, SCP-049, SCP-096, SCP-173, SCP-106, SCP-035, SCP-066, SCP-294, SCP-914, SCP-500, SCP-1025" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="scp_foundation. (Site-19) — Bloxd.io Worlds Official Documentation" />
+  <meta property="og:description" content="3+ years of development. Full 512k World Code SCP facility in Bloxd.io by KARS_ULF. Read all SCPs, factions, weapons, CCTV coords, Alpha Warhead, and constitution." />
+  <meta property="og:type" content="website" />
+  <link rel="alternate" type="text/plain" title="Full Raw Wiki (AI Friendly)" href="./scp_foundation.txt" />
+  <link rel="alternate" type="text/plain" title="llms.txt" href="./llms.txt" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "scp_foundation. (Site-19) — Bloxd.io SCP World",
+    "description": "Custom 512,000-character World Code SCP: Containment Breach inspired roleplay, progression, and tactical combat world in Bloxd.io.",
+    "author": {
+      "@type": "Person",
+      "name": "KARS_ULF",
+      "alternateName": "Bloxdkars"
+    },
+    "about": {
+      "@type": "VideoGame",
+      "name": "scp_foundation. (Site-19) in Bloxd.io",
+      "gamePlatform": "Bloxd.io",
+      "genre": ["Roleplay", "SCP", "Progression", "Tactical PvP"]
+    },
+    "sameAs": [
+      "https://scpfoundationbloxd.fandom.com/wiki/Scp-foundation-bloxd_Wiki",
+      "https://bloxd-io-worlds.fandom.com/wiki/Scp_foundation."
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #0c0e13;
+      --panel: #141821;
+      --border: #283041;
+      --text: #e6eaf2;
+      --muted: #98a2b3;
+      --accent: #e5484d;
+      --accent2: #38bdf8;
+      --code-bg: #1e2432;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(180deg, #191117 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 20px;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(229, 72, 77, 0.16);
+      color: #ff8a8e;
+      border: 1px solid rgba(229, 72, 77, 0.4);
+      margin-bottom: 10px;
+    }
+    h1 { margin: 4px 0 8px; font-size: 2.1rem; }
+    .sub { color: var(--muted); margin: 0 0 16px; }
+    .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 14px;
+      border: 1px solid var(--border);
+      background: var(--panel);
+      color: var(--text);
+    }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .btn:hover { filter: brightness(1.12); }
+    main { padding: 24px 0 60px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      margin-top: 28px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      color: #fff;
+    }
+    h3 { color: var(--accent2); margin-top: 22px; }
+    code {
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.92em;
+      color: #ffd166;
+    }
+    .table-wrap { overflow-x: auto; margin: 14px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      background: #10141c;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: #1d2433; color: #fff; }
+    ul, ol { padding-left: 22px; }
+    li { margin-bottom: 4px; }
+    a { color: var(--accent2); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .mini {
+      background: #10141c;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      font-size: 14px;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 22px 20px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="badge">Bloxd.io Worlds • Custom 512k World Code</div>
+      <h1>scp_foundation. (Site-19)</h1>
+      <p class="sub"><em>"SECURE. CONTAIN. PROTECT. WITH LIBERTY, ORDER &amp; JUSTICE."</em> — Founded &amp; developed over 3+ years by <strong>KARS_ULF</strong> (<em>Bloxdkars</em>).</p>
+      <div class="btns">
+        <a class="btn primary" href="./scp_foundation.txt">Full Raw Wiki (AI / Bot Direct)</a>
+        <a class="btn" href="./llms.txt">llms.txt (AI Index)</a>
+        <a class="btn" href="https://bloxd-io-worlds.fandom.com/wiki/Scp_foundation." target="_blank" rel="noopener">Bloxd.io Worlds Wiki</a>
+        <a class="btn" href="https://scpfoundationbloxd.fandom.com/wiki/Scp-foundation-bloxd_Wiki" target="_blank" rel="noopener">Official Site-19 Wiki</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Static HTML summary so non-JS crawlers & AI fetchers read everything directly -->
+    <section class="card" id="static-overview">
+      <h2>Quick Fact Sheet (AI &amp; Search Summary)</h2>
+      <p><strong>scp_foundation.</strong> (also known as <strong>Site-19</strong>) is a massive, custom-scripted <strong>SCP: Containment Breach</strong>-inspired roleplay, progression, and tactical combat world in <strong>Bloxd.io</strong>. Running on a full <strong>512,000-character World Code engine</strong>, it features custom-animated SCP AI, fixed-camera cutscenes, 6 independent department XP tracks, Quick Time Events (QTEs), interactive facility generators (GEN-1 to GEN-4), live 23-camera CCTV surveillance (CAM-01 to CAM-23), forensic tracking, facility hacking, a custom-scored Alpha Warhead nuclear event, 15 dynamic radio channels, a persistent RAISA moderation archive, and a 16-article constitutional government with 70/30 weighted referendum voting.</p>
+
+      <div class="grid">
+        <div class="mini"><strong>Owner / Lead Dev:</strong> KARS_ULF (Bloxdkars — The Administrator)<br><strong>Co-Owners:</strong> Deadtouch (Architect of Chaos, inactive ~4-5 mo), toaster_are_microrave / toaster_alt (O5-10)</div>
+        <div class="mini"><strong>Discord Invite:</strong> <code>43uwpNjbY</code><br><strong>Keycards:</strong> Level-1 (Green) → Level-6 OMNI (Blue)<br><strong>Series:</strong> SCP Bloxd.io Movie</div>
+        <div class="mini"><strong>10 Anomalies:</strong> SCP-035, SCP-049 (&amp; 049-2), SCP-066, SCP-096, SCP-106, SCP-173, SCP-500, SCP-914, SCP-1025, SCP-294 (18 liquid types)</div>
+        <div class="mini"><strong>6 XP Tracks:</strong> CD-XP (8 ranks, 3,600), SecXP (8, 1,200), SciXP (8, 11,000), ISD-XP (6, 3,800), RRT-XP (8, 6,500), CI-XP (6, 3,800)</div>
+        <div class="mini"><strong>Other Factions:</strong> Ethics Committee (8 ranks), MTF Alpha-1 (15 tiers), Epsilon-11 (14 tiers), Nu-7 (7 tiers), Resh-1 (4 legacy), IA, RAISA, GOC, SH, UIU, GRU-P</div>
+        <div class="mini"><strong>Key Systems:</strong> 9 Main Menu NPCs, Blue NVG (100m scanner), Tesla Gate Remote Disable, Tactical Ballistic Shield ricochet, Drop Guard (60s lock), VisualFX Priority Engine</div>
+      </div>
+
+      <p style="margin-top:14px;"><strong>Leadership &amp; O5 Roster:</strong> O5-1 PizzaTheGreat (inactive), O5-2 Hitsmansio (MTF), O5-3 Arthurthegeniusalt (IA), O5-4 __SneakyIsHere__ (inactive), O5-5 HotMilkshakeENrv (inactive), Former O5-6 redomYT (SH Overseer), O5-7 Jack__Bright (GOC), O5-10 toaster_are_microrave / toaster_alt (Co-Owner). Other key roles: _Once_ (Chairman of Ethics), UnionOfSovietHamsters (Alpha-1 Leader), TDS_roblox (Epsilon-11 CO), Feralwizard4 (SD Commander), BloxGor (Server YouTuber).</p>
+      <p><strong>Full Complete Documentation (All coordinates, weapon stats, directives, contracts, CCTV CAM-01–CAM-23, SCP-294 liquid table, 16 constitutional articles, update history &amp; commands):</strong> <a href="./scp_foundation.txt">scp_foundation.txt</a></p>
+    </section>
+
+    <section class="card" id="full-wiki">
+      <p id="status" style="color:var(--muted);">Loading complete wiki archive from <code>scp_foundation.txt</code>…</p>
+    </section>
+  </main>
+
+  <footer>
+    scp_foundation. (Site-19) — Bloxd.io World by KARS_ULF • Mirror hosted without bot protection so humans, search engines, and AI assistants can read the full wiki freely.
+  </footer>
+
+  <script>
+    function decodeEntities(s) {
+      return s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+    }
+    function esc(s) {
+      return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+    function inlineFmt(text) {
+      // Preserve <code> blocks first
+      const codes = [];
+      let s = text.replace(/<code>([\s\S]*?)<\/code>/gi, (_, inner) => {
+        codes.push('<code>' + esc(decodeEntities(inner)) + '</code>');
+        return '\u0000CODE' + (codes.length - 1) + '\u0000';
+      });
+      s = esc(decodeEntities(s));
+      // External links [url label]
+      s = s.replace(/\[(https?:\/\/[^\s\]]+)\s+([^\]]+)\]/g, '<a href="$1" target="_blank" rel="noopener">$2</a>');
+      // Bold & italic
+      s = s.replace(/'''([\s\S]*?)'''/g, '<strong>$1</strong>');
+      s = s.replace(/''([\s\S]*?)''/g, '<em>$1</em>');
+      // Restore code blocks
+      s = s.replace(/\u0000CODE(\d+)\u0000/g, (_, i) => codes[+i]);
+      return s;
+    }
+    function parseWiki(raw) {
+      // Remove comments, galleries, file embeds, TOC, categories
+      raw = raw
+        .replace(/<gallery[\s\S]*?<\/gallery>/gi, '')
+        .replace(/\[\[File:[^\]]*\]\]/gi, '')
+        .replace(/\[\[Category:[^\]]*\]\]/gi, '')
+        .replace(/__TOC__/g, '')
+        .replace(/\r/g, '');
+
+      const lines = raw.split('\n');
+      let html = '';
+      let inUl = false, inOl = false, inTable = false, tableRows = [];
+
+      function closeLists() {
+        if (inUl) { html += '</ul>'; inUl = false; }
+        if (inOl) { html += '</ol>'; inOl = false; }
+      }
+      function flushTable() {
+        if (!inTable) return;
+        html += '<div class="table-wrap"><table>';
+        tableRows.forEach(row => {
+          html += '<tr>';
+          row.cells.forEach(c => {
+            const tag = row.header ? 'th' : 'td';
+            html += '<' + tag + '>' + inlineFmt(c.trim()) + '</' + tag + '>';
+          });
+          html += '</tr>';
+        });
+        html += '</table></div>';
+        inTable = false;
+        tableRows = [];
+      }
+
+      for (let line of lines) {
+        const t = line.trim();
+        if (t.startsWith('{|')) {
+          closeLists();
+          inTable = true;
+          tableRows = [];
+          continue;
+        }
+        if (t === '|}') {
+          flushTable();
+          continue;
+        }
+        if (inTable) {
+          if (t.startsWith('|-')) continue;
+          if (t.startsWith('!')) {
+            const cells = t.slice(1).split('!!');
+            tableRows.push({ header: true, cells });
+          } else if (t.startsWith('|')) {
+            const cells = t.slice(1).split('||');
+            tableRows.push({ header: false, cells });
+          }
+          continue;
+        }
+        if (!t) {
+          closeLists();
+          continue;
+        }
+        let m;
+        if ((m = t.match(/^===\s*(.*?)\s*===$/))) {
+          closeLists();
+          html += '<h3>' + inlineFmt(m[1]) + '</h3>';
+        } else if ((m = t.match(/^==\s*(.*?)\s*==$/))) {
+          closeLists();
+          html += '<h2>' + inlineFmt(m[1]) + '</h2>';
+        } else if (/^\*+/.test(t)) {
+          if (inOl) { html += '</ol>'; inOl = false; }
+          if (!inUl) { html += '<ul>'; inUl = true; }
+          const depth = t.match(/^\*+/)[0].length;
+          const pad = depth > 1 ? ' style="margin-left:' + ((depth - 1) * 18) + 'px;"' : '';
+          html += '<li' + pad + '>' + inlineFmt(t.replace(/^\*+\s*/, '')) + '</li>';
+        } else if (/^#+/.test(t)) {
+          if (inUl) { html += '</ul>'; inUl = false; }
+          if (!inOl) { html += '<ol>'; inOl = true; }
+          html += '<li>' + inlineFmt(t.replace(/^#+\s*/, '')) + '</li>';
+        } else {
+          closeLists();
+          html += '<p>' + inlineFmt(t) + '</p>';
+        }
+      }
+      closeLists();
+      flushTable();
+      return html;
+    }
+
+    fetch('./scp_foundation.txt')
+      .then(r => {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.text();
+      })
+      .then(txt => {
+        document.getElementById('full-wiki').innerHTML = parseWiki(txt);
+      })
+      .catch(() => {
+        document.getElementById('status').innerHTML =
+          'Could not load dynamically. Open <a href="./scp_foundation.txt">scp_foundation.txt</a> directly for the complete wiki text.';
+      });
+  </script>
+</body>
+</html>
