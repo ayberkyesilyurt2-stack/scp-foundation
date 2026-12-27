@@ -1,0 +1,12 @@
+# scp_foundation. (Site-19) — Bloxd.io SCP Roleplay World
+
+> Official bot-friendly mirror of the scp_foundation. (Site-19) Fandom wiki page. Founded and developed over 3+ years by KARS_ULF (Bloxdkars) on a 512,000-character World Code engine in Bloxd.io.
+
+## Core Documentation
+- [Complete Unedited Wiki Source (All Coordinates, Stats, SCPs, Departments, CCTV, Commands, Constitution & History)](./scp_foundation.txt): Full raw MediaWiki text containing every detail of scp_foundation. (Site-19).
+- [Formatted Web Page](./index.html): Human- and search-friendly overview with full live wiki render.
+
+## External Links
+- Bloxd.io Worlds Wiki: https://bloxd-io-worlds.fandom.com/wiki/Scp_foundation.
+- Official Dedicated Site-19 Wiki: https://scpfoundationbloxd.fandom.com/wiki/Scp-foundation-bloxd_Wiki
+- Discord Invite Code: 43uwpNjbY
